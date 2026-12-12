@@ -11,6 +11,7 @@
 
 | ID/CVE      | Source      | Severity | Details |
 | :--------- | :-------- | :------ | :------ |
+| <a href="https://vuldb.com/cve/CVE-2026-134902">CVE-2026-134902</a> | mint | 6.3 Moderate | erlang resource exhaustion / http |
 | <a href="https://github.com/goreleaser/nfpm/security/advisories/GHSA-cfgx-mprf-xh64">GHSA-cfgx-mprf-xh64</a> | nfpm | 9.4 Crit | Supply-chain attack + RCE |
 | <a href="https://github.com/goreleaser/nfpm/security/advisories/GHSA-839m-5qhj-w4rm">GHSA-839m-5qhj-w4rm</a> | nfpm | 7.5 High | Incorrect escaping results in Arbitrary Code Execution |
 | <a href="https://github.com/pbatard/rufus/security/advisories/GHSA-w4w7-p3x2-3p83">GHSA-w4w7-p3x2-3p83</a> | Rufus | 8.5 High | Inpromper validation of symlinks allow arbitrary host file writes as Administrator  |
