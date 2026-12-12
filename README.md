@@ -10,7 +10,7 @@
 </h2>
 
 | ID/CVE      | Source      | Severity | Details |
-| :--------- | :-------- | :------ | :------ |
+| :--------- | :-------- | :----------- | :------ |
 | <a href="https://vuldb.com/cve/CVE-2026-134902">CVE-2026-134902</a> | mint | 6.3 Med | erlang resource exhaustion / http |
 | <a href="https://github.com/goreleaser/nfpm/security/advisories/GHSA-cfgx-mprf-xh64">GHSA-cfgx-mprf-xh64</a> | nfpm | 9.4 Crit | Supply-chain attack + RCE |
 | <a href="https://github.com/goreleaser/nfpm/security/advisories/GHSA-839m-5qhj-w4rm">GHSA-839m-5qhj-w4rm</a> | nfpm | 7.5 High | Incorrect escaping results in Arbitrary Code Execution |
