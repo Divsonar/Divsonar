@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/holden-han/" target="blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn" /></a>
 </h2>
 
-| ID/CVE | Source | Severity <img width=20/> | Details |
+| ID/CVE | Source | Severity <img width=10/> | Details |
 | --------- | -------- | ----------- | - |
 | <a href="https://vuldb.com/cve/CVE-2026-134902">CVE-2026-134902</a> | mint | 6.3 Med | erlang resource exhaustion / http |
 | <a href="https://github.com/goreleaser/nfpm/security/advisories/GHSA-cfgx-mprf-xh64">GHSA-cfgx-mprf-xh64</a> | nfpm | 9.4 Crit | Supply-chain attack + RCE |
